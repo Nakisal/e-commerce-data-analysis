@@ -1,0 +1,6 @@
+# Jupyter 检查点
+.ipynb_checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
